@@ -1,0 +1,28 @@
+:root {
+  --text: #1a1a1a;
+  --background: #ffffff;
+  --line: #d0d0d0;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  color: var(--text);
+  background: var(--background);
+  font-family: system-ui, "Hiragino Sans", "Noto Sans JP", sans-serif;
+  line-height: 1.8;
+}
+
+a { color: inherit; }
+img { display: block; max-width: 100%; height: auto; }
+
+.site-header {
+  padding: 16px 24px;
+  border-bottom: 1px solid var(--line);
+}
+.site-header a { font-weight: 700; text-decoration: none; }
+
+main { max-width: 800px; margin: 0 auto; padding: 48px 24px; }
+h1, h2 { line-height: 1.4; }
+.page-list { padding-left: 1.2em; }
